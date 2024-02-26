@@ -1,0 +1,1 @@
+SC-200: Mitigate threats using Microsoft Defender XDR - notes updated now.
